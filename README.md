@@ -11,6 +11,20 @@ I analysed two years of online retail transactions (December 2009 to December 20
 - 51% of customers are churned (no purchase in the last 90 days of the data)
 - The United Kingdom accounts for 83% of revenue
 
+## Dashboard preview
+
+### Page 1
+![Dashboard page 1](Project%20Report%20and%20Dashboard%20Image/Page%201.png)
+
+### Page 2
+![Dashboard page 2](Project%20Report%20and%20Dashboard%20Image/Page%202%20.png)
+
+### Page 3
+![Dashboard page 3](Project%20Report%20and%20Dashboard%20Image/Page%203.png)
+
+### Page 4
+![Dashboard page 4](Project%20Report%20and%20Dashboard%20Image/Page%204.png)
+
 | Segment | Customers | Share of customers | Share of revenue | Median days since last order |
 |---|---:|---:|---:|---:|
 | Champions | 1,291 | 22.0% | 68.1% | 16 |
