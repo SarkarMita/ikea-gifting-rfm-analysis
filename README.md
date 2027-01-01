@@ -6,7 +6,7 @@ I analysed two years of online retail transactions (December 2009 to December 20
 
 ## Key results
 
-- 5,881 customers and £17.4M revenue in the analysis data
+- 5,881 customers and $17.4M revenue in the analysis data
 - Champions are 22% of customers and bring in 68% of revenue
 - 51% of customers are churned (no purchase in the last 90 days of the data)
 - The United Kingdom accounts for 83% of revenue
